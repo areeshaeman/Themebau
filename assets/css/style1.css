@@ -1,0 +1,55 @@
+*{
+    position: relative;
+    margin: 0%;
+    padding: 0%;
+}
+.navbar {
+    background-color: transparent; 
+    transition: background-color 0.5s ease;
+    }
+  .navbar.scrolled {
+    background-color: #000; 
+   }
+   .circle{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(38, 37, 37);
+    border-radius: 90%;
+    position: relative;
+    bottom: 15rem;
+    left: 15%;
+    overflow: hidden;
+  }
+  .text{
+    position: absolute;
+    top:40%;
+    left: 6%;
+  }
+  /* transition */
+  .kid5 img{  
+    transition: all  ease 0.60s;
+  }
+  .kid5 img:hover{
+    transform: translatey(-20px);
+  }
+
+
+
+ /* carsol of section */
+* { box-sizing: border-box; }
+body { font-family: sans-serif; }
+.carousel {
+    height: 700px;
+  background: transparent;
+}
+.carousel-cell {
+  width: 30%;
+  height: 300px;
+  margin-right: 10px;
+  border-radius: 5px;
+  margin: 5rem;
+}
+.carousel-cell:before {
+  display: block;
+ 
+}
